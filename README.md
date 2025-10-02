@@ -1,7 +1,6 @@
 # FTU conference page
-- Mostly px-5
-- daisyui doesn't compile on vercel so I pasted the whole static css to daisyui.css
-- Supports En
+
+Written in Assembly for maximum performance.
 
 # Credit where the credit is due:
 Thank you [CreativeDesignsGuru](https://creativedesignsguru.com)
